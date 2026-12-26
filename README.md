@@ -18,9 +18,5 @@ Descarga el proyecto con **Code → Download ZIP** y descomprímelo.
 - **Solo ver los resultados:** abre el archivo `.html` con tu navegador.
   No hace falta instalar nada.
 - **Ejecutar el código:** abre el archivo `.ipynb` con Jupyter, VS Code
-  u otro editor compatible. Necesitas Python 3.12 o superior y las
+  u otro editor compatible. Necesitarás Python 3.12 o superior y las
   librerías del proyecto:
-
-  ```
-  python -m pip install -r requirements.txt
-  ```
