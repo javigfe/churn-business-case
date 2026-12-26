@@ -1,22 +1,23 @@
-# Predicción de churn de clientes
+# Customer Churn Prediction
 
-Proyecto completo de *machine learning* para identificar qué clientes tienen riesgo
-de darse de baja, con el fin de poder contactarlos a tiempo.
+An end-to-end machine learning project that identifies customers at risk
+of leaving, so they can be contacted in time.
 
-## Metodología
+## Methodology
 
-- Preparación de los datos
-- Modelo XGBoost con scikit-learn
-- Ajuste de hiperparámetros con `GridSearchCV`
-- Evaluación con matriz de confusión, `classification_report`
-  e importancia de variables
+- Data preparation
+- XGBoost model using its scikit-learn API
+- Hyperparameter tuning with `GridSearchCV`
+- Evaluation with a confusion matrix, `classification_report`
+  and feature importances
+- Interpretation of the problem and results from a business perspective
 
-## Cómo verlo
+## How to view it
 
-Descarga el proyecto con **Code → Download ZIP** y descomprímelo.
+Clone or download the project.
 
-- **Solo ver los resultados:** abre el archivo `.html` con tu navegador.
-  No hace falta instalar nada.
-- **Ejecutar el código:** abre el archivo `.ipynb` con Jupyter, VS Code
-  u otro editor compatible. Necesitarás Python 3.12 o superior y las
-  librerías del proyecto:
+- **To see the results:** open the `.html` file in your browser.
+  Nothing needs to be installed.
+- **To run the code:** open the `.ipynb` file with Jupyter, VS Code
+  or any compatible editor. You will need Python 3.12 or higher and the
+  project libraries (`requirements.txt`):
