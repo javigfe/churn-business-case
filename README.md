@@ -1,20 +1,37 @@
-# Consulting Assessment: predicción de churn
+# Predicción de churn de clientes
 
-Análisis y modelo para predecir qué clientes es probable que abandonen.
+Proyecto completo de *machine learning* para identificar qué clientes tienen riesgo
+de darse de baja, con el fin de poder contactarlos a tiempo.
 
-## Requisitos
-- Python 3.13
-- Git
+## Metodología
 
-## Cómo ejecutarlo (CMD de Windows)
+- Preparación de los datos
+- Modelo XGBoost con scikit-learn
+- Ajuste de hiperparámetros con `GridSearchCV`
+- Evaluación con matriz de confusión, `classification_report`
+  e importancia de variables
 
-```bat
-git clone https://github.com/TU_USUARIO/TU_REPO.git
-cd TU_REPO
-py -3.13 -m venv .venv
-.venv\Scripts\activate
-python -m pip install -r requirements.txt
-jupyter notebook
-```
+## Cómo ejecutarlo
 
-Se abrirá Jupyter en el navegador. Abre `NOMBRE_DEL_NOTEBOOK.ipynb` y selecciona **Kernel → Restart Kernel and Run All Cells**.
+### En el navegador
+
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/javigfe/churn_business_case/HEAD)
+
+1. Pulsa el botón y espera a que cargue (puede tardar unos minutos).
+2. Abre el archivo `.ipynb`.
+3. En el menú, selecciona **Run → Run All Cells**.
+
+### En tu ordenador
+
+Necesitas Python 3.12 o superior (recomendado 3.13).
+
+1. Descarga el proyecto con **Code → Download ZIP** y descomprímelo,
+   o clona el repositorio.
+2. En una terminal, desde la carpeta del proyecto, instala las librerías:
+
+   ```
+   python -m pip install -r requirements.txt
+   ```
+
+3. Abre el archivo `.ipynb` con Jupyter (`jupyter notebook`),
+   VS Code o el editor que prefieras.
